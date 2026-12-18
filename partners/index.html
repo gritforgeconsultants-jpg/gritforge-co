@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Partner Network | GritForge</title>
+<meta name="description" content="Explore a flexible, independent sales partnership with GritForge. Put your business relationships and sales experience to work helping contractors grow.">
+<meta name="theme-color" content="#0b0d0f">
+<link rel="canonical" href="https://gritforge.co/partners/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Experience Never Retires | GritForge Sales Partners">
+<meta property="og:description" content="Your relationships. Our technology. Explore the GritForge independent sales partner network.">
+<meta property="og:url" content="https://gritforge.co/partners/">
+<meta property="og:image" content="https://gritforge.co/partners/experience-never-retires.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=4c43c92">
+<style>
+.partner-page .site-header .btn{white-space:nowrap}
+.partner-page .site-nav{margin-left:auto}
+.partner-hero{padding:clamp(2.75rem,7vw,5.75rem) 0}
+.partner-hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:center;gap:clamp(1.5rem,5vw,4.5rem)}
+.partner-hero h1{font-size:clamp(3rem,6.7vw,6rem);font-weight:700;line-height:.96;max-width:12ch;letter-spacing:-.025em}
+.partner-hero h1 span{color:var(--accent-soft)}
+.partner-hero p.hero-lead{font-size:clamp(1.02rem,1.5vw,1.2rem);line-height:1.7;margin:1.4rem 0 1.6rem}
+.partner-hero .btn{min-height:48px;padding:.85rem 1.2rem}
+.partner-note{font-size:.87rem;line-height:1.55;color:var(--text-dim);max-width:58ch;margin:1.15rem 0 0}
+.campaign-art{margin:0;min-width:0}
+.campaign-art img{display:block;width:100%;height:auto;box-shadow:0 25px 75px #0006;border:1px solid var(--line)}
+.campaign-art figcaption{font-size:.75rem;color:var(--text-dim);margin-top:.55rem;text-align:right}
+.partner-strip{background:#11171c;border-block:1px solid var(--line)}
+.partner-strip-inner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:1.1rem 0}
+.partner-strip-inner div{padding:.4rem 1.2rem;border-right:1px solid var(--line)}
+.partner-strip-inner div:first-child{padding-left:0}
+.partner-strip-inner div:last-child{border-right:0}
+.partner-strip-inner strong{display:block;color:var(--text);font-size:1rem}
+.partner-strip-inner span{display:block;color:var(--text-dim);font-size:.88rem;margin-top:.3rem}
+.partner-page h2{font-size:clamp(2rem,4.5vw,3.5rem);line-height:1}
+.partner-page .section-head{margin-bottom:2rem}
+.partner-page .section-head p{font-size:1rem;line-height:1.65}
+.partner-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.partner-option{border:1px solid var(--line);background:linear-gradient(145deg,#1b2229,#11171c);padding:clamp(1.35rem,3.5vw,2rem)}
+.partner-option h3{font-size:1.7rem;line-height:1.05}
+.partner-option p{color:var(--text-dim);line-height:1.65}
+.partner-option .label{display:block;color:var(--accent-soft);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.55rem}
+.partner-option ul{padding-left:1.2rem;line-height:1.6;color:var(--text);margin-bottom:0}
+.partner-option li+li{margin-top:.4rem}
+.products{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.products li{min-height:104px;padding:1rem;border:1px solid var(--line);background:var(--panel)}
+.products strong{font-size:1.15rem;font-family:Rajdhani,"Segoe UI",sans-serif;display:block}
+.products span{font-size:.9rem;line-height:1.5;color:var(--text-dim);display:block;margin-top:.4rem}
+.partner-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding:0;margin:0;list-style:none}
+.partner-flow li{border-top:2px solid var(--accent);padding-top:1.1rem}
+.partner-flow h3{font-size:1.5rem}
+.partner-flow p{color:var(--text-dim);line-height:1.6}
+.apply-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1.5rem,5vw,4rem);align-items:start}
+.apply-grid .section-head{margin:0}
+.apply-grid .section-head p{margin:1rem 0}
+.partner-form{background:var(--panel);border:1px solid var(--line);padding:clamp(1.15rem,3vw,2rem)}
+.partner-form h3{font-size:1.8rem;line-height:1;margin-bottom:1rem}
+.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.field{min-width:0;display:grid;gap:.4rem}
+.field.full{grid-column:1/-1}
+.field label,.partner-form legend{font-size:.9rem;font-weight:600;color:var(--text)}
+.field input,.field select,.field textarea{display:block;width:100%;min-width:0;font:inherit;color:var(--text);background:#0d1114;border:1px solid #3c4851;border-radius:3px;padding:.78rem .8rem}
+.field textarea{min-height:116px;resize:vertical}
+.field :is(input,select,textarea):focus-visible,.partner-page a:focus-visible,.partner-form button:focus-visible,.consent input:focus-visible{outline:2px solid var(--accent-soft);outline-offset:3px}
+.field input::placeholder,.field textarea::placeholder{color:#84929d}
+.consent{display:flex;gap:.65rem;align-items:flex-start;color:var(--text-dim);line-height:1.5;font-size:.875rem;margin:1.2rem 0}
+.consent input{margin-top:.25rem;accent-color:var(--accent);width:1rem;height:1rem;flex:none}
+.partner-form .btn{width:100%;min-height:48px;font:600 .88rem "IBM Plex Sans",sans-serif;cursor:pointer}
+.form-caption{font-size:.82rem;color:var(--text-dim);line-height:1.6;margin:.9rem 0 0}
+.form-caption a,.direct-email{color:var(--accent-soft);text-decoration:underline;text-underline-offset:.22em}
+.contact-box{padding-top:1.2rem;margin-top:1.25rem;border-top:1px solid var(--line)}
+.contact-box p{color:var(--text-dim);line-height:1.6}
+.honeypot{display:none!important}
+#interest{scroll-margin-top:5rem}
+@media(max-width:800px){
+.partner-hero-grid,.apply-grid{grid-template-columns:1fr}
+.campaign-art{max-width:560px}
+.partner-strip-inner{grid-template-columns:1fr;padding:.65rem 0}
+.partner-strip-inner div,.partner-strip-inner div:first-child{padding:.7rem 0;border-right:0;border-bottom:1px solid var(--line)}
+.partner-strip-inner div:last-child{border-bottom:0}
+.partner-options,.partner-flow{grid-template-columns:1fr}
+.products{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){.products,.field-grid{grid-template-columns:1fr}.partner-page .brand-sub{display:none}.partner-page .brand-name{font-size:1.13rem}.partner-page .site-header .btn{font-size:.7rem;padding:.65rem .7rem}.partner-hero h1{font-size:clamp(2.75rem,12vw,3.65rem)}}
+</style>
+</head>
+<body class="partner-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="/" aria-label="GritForge home"><span class="brand-mark" aria-hidden="true"></span><span class="brand-block"><span class="brand-name">GRITFORGE</span><span class="brand-sub">Sales Partner Network</span></span></a>
+<nav class="site-nav" aria-label="Primary"><a href="#opportunity">Opportunity</a><a href="#solutions">What We Sell</a><a href="#how-it-works">How it works</a><a href="/">Main site</a></nav>
+<a class="btn btn-primary" href="#interest">Express Interest</a>
+</div></header>
+<main id="main">
+<section class="partner-hero" aria-labelledby="hero-title"><div class="container partner-hero-grid">
+<div>
+<p class="eyebrow">GritForge Sales Partner Network</p>
+<h1 id="hero-title">Experience <span>never retires.</span></h1>
+<p class="hero-lead">Put the relationships you've built to work. Help contractors and business owners solve real problems, with GritForge technology and technical support behind you.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#interest">Let's Talk</a><a class="btn btn-ghost" href="#opportunity">Explore the Opportunity</a></div>
+<p class="partner-note">Explore a proposed independent, performance-based partnership. Compensation and working arrangements will be agreed in writing before any engagement; earnings are not guaranteed.</p>
+</div>
+<figure class="campaign-art"><img src="experience-never-retires.webp" alt="GritForge campaign artwork featuring three experienced professionals collaborating in an industrial office." width="1100" height="1100" fetchpriority="high"><figcaption>Campaign illustration</figcaption></figure>
+</div></section>
+<div class="partner-strip"><div class="container partner-strip-inner"><div><strong>Your relationships</strong><span>Sell to industries you understand.</span></div><div><strong>Our technical support</strong><span>We help demonstrate and deliver the solutions.</span></div><div><strong>Flexible partnership</strong><span>Choose a level of involvement that works for you.</span></div></div></div>
+<section class="section" id="opportunity"><div class="container">
+<div class="section-head"><h2>Find the partnership that fits you.</h2><p>Whether you're an independent sales professional, former business owner, consultant or exploring your next chapter, we want to hear from people who understand business, build trust and deliver results.</p></div>
+<div class="partner-options">
+<article class="partner-option"><span class="label">Make the introduction</span><h3>Referral Partner</h3><p>Connect GritForge with business owners who could benefit from our solutions. We handle discovery, proposals and delivery.</p><ul><li>Introduce qualified business opportunities.</li><li>Maintain your professional independence.</li><li>Potential referral compensation on eligible business.</li></ul></article>
+<article class="partner-option"><span class="label">Develop the relationship</span><h3>Independent Sales Partner</h3><p>Work with prospects throughout the sales conversation. Bring your expertise and let GritForge support the technical side.</p><ul><li>Develop business relationships and opportunities.</li><li>Collaborate on demonstrations and proposals.</li><li>Potential commission on eligible business.</li></ul></article>
+</div>
+<p class="partner-note">This page is an invitation to discuss potential partnerships, not an offer of employment or a promise of specific compensation. All qualified backgrounds are welcome.</p>
+</div></section>
+<section class="section section-contrast" id="solutions"><div class="container">
+<div class="section-head"><h2>Real solutions for real businesses.</h2><p>Represent practical technology and services that help contractors and small businesses compete.</p></div>
+<ul class="products">
+<li><strong>Bid Engine</strong><span>Structured estimating and bid intelligence.</span></li>
+<li><strong>ForgeView</strong><span>Digital takeoffs and 3D modeling.</span></li>
+<li><strong>Bid &amp; estimating support</strong><span>Professional support for construction teams.</span></li>
+<li><strong>Workflow automation</strong><span>Bid intake, operational systems and AI integration.</span></li>
+<li><strong>Lead generation</strong><span>Identify business and project opportunities.</span></li>
+<li><strong>Website &amp; custom systems</strong><span>Digital tools designed around a business's needs.</span></li>
+</ul></div></section>
+<section class="section" id="how-it-works"><div class="container">
+<div class="section-head"><h2>You open doors. We build what comes next.</h2></div>
+<ol class="partner-flow"><li><h3>Bring your industry knowledge.</h3><p>Identify the right business owners and understand their challenges.</p></li><li><h3>Connect with GritForge.</h3><p>Bring us into the conversation to help demonstrate the right solution and develop a proposal.</p></li><li><h3>Build a working partnership.</h3><p>Agree on the sales process, eligible revenue and compensation before doing business together.</p></li></ol>
+</div></section>
+<section class="section section-contrast" id="interest"><div class="container apply-grid">
+<div>
+<div class="section-head"><h2>Let's start a conversation.</h2><p>Tell us about your experience, the industries you know and the type of partnership you're interested in. We will review your inquiry and discuss the opportunity with you.</p></div>
+<div class="contact-box"><strong>Prefer email?</strong><p>Reach Arron Fain directly at <a class="direct-email" href="mailto:arron@gritforge.co?subject=GritForge%20Sales%20Partner%20Inquiry">arron@gritforge.co</a>.</p></div>
+</div>
+<form class="partner-form" action="https://formsubmit.co/arron@gritforge.co" method="POST">
+<h3>Partner inquiry</h3>
+<input type="hidden" name="_subject" value="New GritForge Sales Partner Inquiry">
+<input type="hidden" name="_next" value="https://gritforge.co/partners/thanks.html">
+<input type="hidden" name="_template" value="table">
+<div class="honeypot" aria-hidden="true"><label>Leave this field blank<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+<input type="hidden" name="campaign_source" id="campaign-source" value="direct">
+<div class="field-grid">
+<div class="field"><label for="partner-name">Full name *</label><input id="partner-name" name="name" autocomplete="name" maxlength="120" required></div>
+<div class="field"><label for="partner-email">Email *</label><input id="partner-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+<div class="field"><label for="partner-phone">Phone (optional)</label><input id="partner-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
+<div class="field"><label for="partner-market">City / state or market *</label><input id="partner-market" name="market" autocomplete="address-level2" maxlength="160" required></div>
+<div class="field full"><label for="partner-type">Which opportunity interests you? *</label><select id="partner-type" name="partnership_type" required><option value="">Select a partnership</option><option>Referral partner</option><option>Independent sales partner</option><option>Open to either</option></select></div>
+<div class="field full"><label for="partner-experience">Tell us about your sales or industry experience *</label><textarea id="partner-experience" name="experience" maxlength="1600" rows="4" placeholder="Industries, sales background, and the kinds of businesses you know." required></textarea></div>
+</div>
+<label class="consent"><input type="checkbox" name="consent_to_contact" value="yes" required><span>I agree that GritForge may contact me about this partnership inquiry. I understand this does not commit either party to an agreement.</span></label>
+<button class="btn btn-primary" type="submit">Send Partner Inquiry</button>
+<p class="form-caption">Your inquiry will be sent to GritForge via its email form provider, <a href="https://formsubmit.co/" target="_blank" rel="noopener noreferrer">FormSubmit</a>. Do not include confidential customer lists, financial information or other sensitive data.</p>
+</form>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><div><p class="footer-brand">GRITFORGE</p><p class="small">Preconstruction Intelligence Platform</p></div><div class="footer-links"><a href="/">Main site</a><a href="https://gritforgeconsultants.com">Consulting</a><a href="#interest">Partner inquiry</a></div><p class="small">© <span id="year"></span> GritForge. All rights reserved.</p></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const params=new URLSearchParams(location.search);
+const source=['utm_source','utm_medium','utm_campaign'].map(k=>(params.get(k)||'').slice(0,100)).filter(Boolean).join(' / ');
+document.getElementById('campaign-source').value=source||'direct';
+</script>
+</body>
+</html>
